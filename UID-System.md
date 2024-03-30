@@ -8,10 +8,10 @@ There are 3 settings for the UID System.
 
 To choose the system, you have to select the one you wish to use in the CBA Settings area of ETR Enhanced Ranks.
 
-### Disabled
+# Disabled
 This just disables the system, and normal unit attribute will be used for players.
 
-### Config
+# Config
 This system uses the config/missionConfig system.
 This allows you to assign ranks with config.
 
@@ -41,7 +41,7 @@ class etr_ranks_uids {
     };
 };
 ```
-### CBA Settings
+# CBA Settings
 This system uses CBA settings, which means it can be easier for those that don't feel like working with configs.
 
 This system allows you to define up to a pre-defined amount of ranks, and which uids should be given these to.
