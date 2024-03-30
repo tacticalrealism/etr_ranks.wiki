@@ -1,1 +1,4 @@
-Welcome to the etr_ranks wiki!
+Welcome to the ETR Enhanced Ranks wiki!
+
+Here are some interesting topics:
+* [[UID System]]
