@@ -8,6 +8,9 @@ There are 3 settings for the UID System.
 
 To choose the system, you have to select the one you wish to use in the CBA Settings area of ETR Enhanced Ranks.
 
+To find all faction/country and rank id's have a look at this file:
+https://github.com/tacticalrealism/etr_ranks/blob/main/addons/assets/insignias.hpp
+
 # Disabled
 This just disables the system, and normal unit attribute will be used for players.
 
