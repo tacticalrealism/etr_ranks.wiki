@@ -49,6 +49,7 @@ Within the CBA Settings you can set an amount of ranks you wish to set.
 
 
 ```sqf
+etr_ranks_functions_uidSystem = 2;
 etr_ranks_uidSystem_amount = "10";
 etr_ranks_uidSystem_rank_1 = '["germany","or1_soldat"]';
 etr_ranks_uidSystem_uids_1 = '["76561198107561012"]';
