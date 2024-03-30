@@ -18,7 +18,7 @@ This system uses the config/missionConfig system.
 This allows you to assign ranks with config.
 
 This can be done in either a mod or via mission description.ext.
-Both ways are done the same way.
+Both ways are done the same way. (Mod config takes priority over description.ext)
 
 ```cpp
 class etr_ranks_uids {
